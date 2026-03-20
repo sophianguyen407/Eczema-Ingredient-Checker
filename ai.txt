@@ -1,0 +1,43 @@
+Ai Disclosure 
+
+1. ingredients.json
+
+I asked chatgpt to generate a list of skincare ingredients that are known to cause eczema irritation and what type of irritation they cause. I also asked for each ingredient
+to be labled either moderate risk or high risk based on how commonly they are associated with eczama irritation. 
+
+The prompt I used: Give me a json formatted list of skincare ingredients that are known to cause eczema irritaiton and what type of irritation they cause. For each ingredient
+label it either moderate risk or high risk based on how commonly it is associated with eczama irritation. 
+
+
+2. normalize.py 
+
+I aksed chatgpt to make a map out synonyms of ingredient names to a single name. This is to ensure that ingredients listed under another name are still detected.
+
+The prompt I used: Using the list of skincare ingredients, make a map out of synonyms of ingredient names to a single name. I want to make sure that the ingredients 
+are listed under a single name so that I can detect them.
+
+3. app.py 
+
+    - I originally made it so users can only upload a jpeg file. I asked chatgpt to make it so users can upload both png and jpeg files.
+
+    The prompt I used: I want to allow users to upload both png and jpeg files. Can you make it so that the file input accepts both types of files?
+
+    What I used from Chatgpts response: mime_type = image_file.mimetype or "image/jpeg" 
+
+
+    - I asked chatgpt to producde the input text to extract the ingredients from the image. I wanted to make sure that it only extracts the ingredient names.
+
+    The prompt I used: I want to extract the ingredient names from the image. produce the input text to extract the ingredients from the image. I only want to extract the ingredient names.
+
+    What I used from Chatgpts response: "Extract only the skincare ingredient names from this image. 
+    Return only a clean comma-separated list in lowercase. 
+    Do not explain anything."
+
+
+
+4. index.html
+
+    - I asked chatgpt to give me a basic outline of the html file. I then edited the html file to my visual preferences and added other details.
+
+    The prompt I used: Can you give me a basic outline of the html file for my website? Make it simple so that I do most of the customization.  Also include an outline for a dropdown menu where users can select the type of product they are checking. 
+

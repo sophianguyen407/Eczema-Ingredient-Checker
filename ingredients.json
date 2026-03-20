@@ -1,0 +1,120 @@
+{
+  "fragrance": {
+    "risk": "high",
+    "reason": "Common eczema irritant; fragrance is a frequent trigger for sensitive skin."
+  },
+  "parfum": {
+    "risk": "high",
+    "reason": "Common eczema irritant; often contains multiple sensitizing compounds."
+  },
+  "methylisothiazolinone": {
+    "risk": "high",
+    "reason": "Preservative linked to allergic skin reactions."
+  },
+  "methylchloroisothiazolinone": {
+    "risk": "high",
+    "reason": "Preservative associated with irritation and contact dermatitis."
+  },
+  "formaldehyde": {
+    "risk": "high",
+    "reason": "Can irritate damaged skin barrier."
+  },
+  "quaternium-15": {
+    "risk": "high",
+    "reason": "Formaldehyde-releasing preservative."
+  },
+  "dmdm hydantoin": {
+    "risk": "high",
+    "reason": "Formaldehyde-releasing preservative."
+  },
+  "imidazolidinyl urea": {
+    "risk": "high",
+    "reason": "May trigger irritation in sensitive skin."
+  },
+  "diazolidinyl urea": {
+    "risk": "high",
+    "reason": "May release formaldehyde and irritate skin."
+  },
+
+  "lavender oil": {
+    "risk": "moderate",
+    "reason": "Essential oils may irritate eczema-prone skin."
+  },
+  "peppermint oil": {
+    "risk": "moderate",
+    "reason": "Cooling oils can trigger sensitivity."
+  },
+  "eucalyptus oil": {
+    "risk": "moderate",
+    "reason": "May irritate damaged skin barrier."
+  },
+  "tea tree oil": {
+    "risk": "moderate",
+    "reason": "Can be irritating for some eczema users."
+  },
+  "citrus oil": {
+    "risk": "moderate",
+    "reason": "Fragrant oils often increase irritation risk."
+  },
+
+  "alcohol denat": {
+    "risk": "moderate",
+    "reason": "May dry skin and weaken barrier function."
+  },
+  "ethanol": {
+    "risk": "moderate",
+    "reason": "Can worsen dryness in eczema-prone skin."
+  },
+  "isopropyl alcohol": {
+    "risk": "moderate",
+    "reason": "Often too drying for eczema-sensitive skin."
+  },
+
+  "sodium lauryl sulfate": {
+    "risk": "moderate",
+    "reason": "Can strip moisture barrier."
+  },
+  "ammonium lauryl sulfate": {
+    "risk": "moderate",
+    "reason": "Can increase dryness and irritation."
+  },
+
+  "glycolic acid": {
+    "risk": "moderate",
+    "reason": "Exfoliating acids may sting compromised skin."
+  },
+  "salicylic acid": {
+    "risk": "moderate",
+    "reason": "May irritate eczema depending on formulation."
+  },
+  "lactic acid": {
+    "risk": "moderate",
+    "reason": "Sometimes tolerated, but may sting inflamed skin."
+  },
+
+  "benzyl alcohol": {
+    "risk": "moderate",
+    "reason": "May irritate very sensitive skin."
+  },
+  "phenoxyethanol": {
+    "risk": "moderate",
+    "reason": "Usually tolerated, but may irritate some users."
+  },
+  "propylene glycol": {
+    "risk": "moderate",
+    "reason": "Known trigger for some eczema users."
+  },
+
+  "retinol": {
+    "risk": "moderate",
+    "reason": "May worsen dryness and sensitivity."
+  },
+  "retinal": {
+    "risk": "moderate",
+    "reason": "Strong active ingredient that may irritate eczema."
+  },
+  "tretinoin": {
+    "risk": "high",
+    "reason": "Often too irritating during eczema flare-ups."
+  }
+}

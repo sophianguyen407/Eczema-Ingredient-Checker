@@ -1,0 +1,106 @@
+{
+  "cleanser": {
+    "affordable": {
+      "Option 1": {
+        "name": "Vanicream Gentle Facial Cleanser for Sensitive Skin",
+        "link": "https://www.amazon.com/Vanicream-Gentle-Cleanser-sensitive-Dispenser/dp/B00QY1XZ4W?th=1",
+        "description": "Helps remove makeup and excess skin oils without drying your skin. Leaves skin feeling clean and soft. Ideal for dry skin."
+      },
+      "Option 2": {
+        "name": "La Roche-Posay Lipikar AP+ Gentle Foaming Moisturizing Wash",
+        "link": "https://www.amazon.com/Roche-Posay-Moisturizing-Niacinamide-Glycerin-Association/dp/B08BJVHYSC?th=1",
+        "description": "Gentle moisturizing face & body wash for dry skin provides 24hr hydration starting in the shower. Non-stripping foam leaves skin clean & soft"
+      }
+    },
+    "high-end": {
+      "Option 1": {
+        "name": "HoliFrog Tashmoo Water Lily Milky Cleanser",
+        "link": "https://www.amazon.com/HoliFrog-Tashmoo-Water-Milky-Cleanser/dp/B0BPTLXL3S",
+        "description": "Soothing non-fragrant botanical extracts help to gently lift makeup and debris—not your natural hydration. This cleanser is also good for any skin type that needs a little extra love, whether from over-exfoliating, aggressive treatments, or seasonal changes."
+      },
+      "Option 2": {
+        "name": "Dermalogica Ultracalming Cleanser",
+        "link": "https://www.amazon.com/Dermalogica-Ultracalming-Cleanser-16-9-Fl/dp/B00D58RWPU?th=1",
+        "description": "Gentle cleansing gel/cream for reactive skin. This pH-balanced, non-foaming cleanser helps calm and cool sensitized skin. Fortifies skin's protective barrier without leaving irritating residue."
+      }
+    }
+  },
+  "toner": {
+    "affordable": {
+      "Option 1": {
+        "name": "Thayers Hydrating Milky Toner",
+        "link": "https://www.thayers.com/shop-all/toners/hydrating-milky-toner/12-oz?srsltid=AfmBOorKpy4IwgbO3qwKF-Jy9c7URWRbit3DdsW0OJJ3SJYiqiNFqrbC",
+        "description": "Tested to boost moisture levels by 35% instantly and deliver up to 48 hours of hydration, this toner helps reinforce the skin's moisture barrier while gently removing impurities. Powered by Hyaluronic Acid and Snow Mushroom, it leaves skin smooth, dewy, and perfectly primed for the rest of your routine."
+      },
+      "Option 2": {
+        "name": "Soonjung pH 5.5 Relief Toner",
+        "link": "https://www.ulta.com/p/soonjung-ph-55-relief-toner-pimprod2049662?sku=2636341",
+        "description": "A low-irritant, weakly acidic toner that calms and soothes skin irritated by external stressors, restoring balance to sensitive or heated skin."
+      }
+    },
+    "high-end": {
+      "Option 1": {
+        "name": "LANEIGE Cream Skin Toner & Moisturizer",
+        "link": "https://www.amazon.com/LANEIGE-Cream-Skin-Toner-Moisturizer/dp/B09P54X2NS",
+        "description": "The original Korean milky toner in a refillable bottle, enriched with nourishing ceramides and peptides for radiant, hydrated glass skin."
+      },
+      "Option 2": {
+        "name": "Sulwhasoo Essential Revitalizing Water",
+        "link": "https://www.amazon.com/Sulwhasoo-Essential-Comfort-Balancing-Water/dp/B09VPBR3LT",
+        "description": "This lightweight, quick-absorbing toner delivers immediate 10-layer hydration* in a single use. It soothes, strengthens the moisture barrier, and visibly enhances clarity and radiance—ideal for all skin types."
+      }
+    }
+  },
+  "moisturizer": {
+    "affordable": {
+      "Option 1": {
+        "name": "La Roche-Posay Lipikar Eczema Soothing Relief Cream",
+        "link": "https://www.laroche-posay.us/our-products/body/body-lotion/lipikar-eczema-cream-3337875588621.html?srsltid=AfmBOopTrWo8yZx8EbhrRk4ZADdEeVwOpYvqW8UBvOYIP5TOIM-I_ZF-",
+        "description": "Soothing eczema cream for targeted areas on body, face, and hands is clinically shown to relieve itchy, irritated skin. This steroid and antibiotic free eczema cream helps visibly reduce the signs of eczema."
+      },
+      "Option 2": {
+        "name": "Vanicream Daily Facial Moisturizer",
+        "link": "https://www.vanicream.com/product/vanicream-daily-facial-moisturizer",
+        "description": "A rich, but lightweight lotion that provides effective moisturization for day or night. It is formulated with hyaluronic acid and 5 key ceramides which help to hydrate and retain the skin's moisture."
+      }
+    },
+    "high-end": {
+      "Option 1": {
+        "name": "Dr. Jart+ Ceramidin Skin Barrier Moisturizing Cream",
+        "link": "https://www.sephora.com/product/dr-jart-ceramidin-tm-skin-barrier-moisturizing-cream-P504007",
+        "description": "A fast-absorbing, cushiony, dermatologist-tested moisturizing cream with five ceramides and panthenol to support a strong skin barrier, add moisture, and visibly boost elasticity."
+      },
+      "Option 2": {
+        "name": "Augustinus Bader The Rich Cream with TFC8 Face Moisturizer",
+        "link": "https://www.sephora.com/product/augustinus-bader-the-rich-cream-with-tfc8-face-moisturizer-P470509",
+        "description": "An intensely hydrating moisturizer powered by patented TFC8 that's clinically shown to reduce the appearance of fine lines, wrinkles, and hyperpigmentation."
+      }
+    }
+  },
+  "sunscreen": {
+    "affordable": {
+      "Option 1": {
+        "name": "Vanicream Sunscreen Broad Spectrum SPF 50+",
+        "link": "https://us.amazon.com/Vanicream-Sunscreen-Broad-Spectrum-Ounce/dp/B0921QT217?th=1",
+        "description": "This water resistant (80 min) mineral sunscreen contains non-nano zinc oxide for broad spectrum, reef friendly protection. Created for sensitive skin, this gentle formula has a lightweight, elegant feel, applies smoothly and is absorbed quickly without leaving a white residue."
+      },
+      "Option 2": {
+        "name": "Neutrogena Pure & Free Baby Mineral Sunscreen Stick with Broad Spectrum SPF 50",
+        "link": "https://www.amazon.com/Neutrogena-Sunscreen-Water-Resistant-Hypoallergenic-PABA-Free/dp/B08JR9Y2NS?tag=everydayhe033-20&ascsubtag=products-reviews-best-sunscreens-eczema&th=1",
+        "description": "Specially formulated baby mineral sunscreen stick is made with zinc oxide, a naturally sourced active ingredient, and contains Purescreen Technology to absorb, reflect and scatter dangerous sun rays"
+      }
+    },
+    "high-end": {
+      "Option 1": {
+        "name": "Dr. Jart+ Every Sun Day Fluid Korean Sunscreen SPF 50+",
+        "link": "https://www.sephora.com/product/dr-jart-every-sun-day-sun-fluid-spf-50-P457522",
+        "description": "A liquid sunscreen with a radiant finish and powerful SPF protection."
+      },
+      "Option 2": {
+        "name": "Anthelios Mineral Zinc Oxide Sunscreen SPF 50",
+        "link": "https://www.laroche-posay.us/our-products/sun/face-sunscreen/anthelios-mineral-zinc-oxide-sunscreen-spf-50-883140000907.html?srsltid=AfmBOoq4GUvMbjAQSWbItFJfQNC9BthyFEWzwwWuYE7zrCxopdZGuKda",
+        "description": "This 100% mineral sunscreen with zinc oxide and titanium dioxide was developed for sensitive skin. The non-whitening, fast-absorbing texture leaves a matte finish on skin."
+      }
+    }
+  }
+}

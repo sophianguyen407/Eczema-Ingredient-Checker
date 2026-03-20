@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title>Skincare Ingredient Checker for Eczema</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: black;
+        }
+
+        .container {                    
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 32px;
+            border-radius: 14px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            margin-top: 0;
+            color: #5d005f;
+        }
+
+        h2 {
+            color: black;
+            margin-top: 32px;
+        }
+
+        h3 {
+            margin-bottom: 8px;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 18px;
+            margin-bottom: 8px;
+        }
+
+        textarea,
+        input[type="file"],
+        select {
+            width: 100%;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        textarea,
+        select {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        input[type="file"] {
+            padding: 10px 0;
+        }
+
+        button {
+            margin-top: 24px;
+            background-color: #5d005f;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            font-size: 16px;
+            border-radius: 8px;
+
+        }
+        .section {
+            margin-top: 28px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .concerns {
+            background-color: #feeded;
+            border: 1px solid #f39898;
+        }
+
+        .recommendations {
+            background-color: #e4f9e8;
+            border: 1px solid #79e287;
+        }
+
+        .detected {
+            background-color: #f4f8ff;
+            border: 1px solid #d6e3f3;
+        }
+
+        .disclaimer {
+            margin-top: 36px;
+            font-size: 14px;
+            color: #6e6c6c;
+            background-color: #e4e1e1;
+            padding: 16px;
+            border-radius: 8px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        .risk-high {
+            color: #b00006;
+            font-weight: bold;
+        }
+
+        .risk-moderate {
+            color: #a86400;
+            font-weight: bold;
+        }
+
+        .note {
+            font-size: 14px;
+            color: #636161;
+            margin-top: 6px;
+        }
+
+        .empty-state {
+            margin-top: 24px;
+            padding: 16px;
+            background-color: #f4f8ff;
+            border-radius: 8px;
+            border: 1px solid #d6e3f3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Eczema Ingredient Checker</h1>
+        <p>
+            Select the type of skincare product, then upload a photo of its ingredient list
+            or paste the ingredients below. This website checks for ingredients that may be
+            potential concerns for eczema-prone skin.
+        </p>
+
+        <form method="POST" enctype="multipart/form-data">
+            <label for="product_type">Select product type</label>
+            <select id="product_type" name="product_type" required>
+                <option value="">- Choose a product type -</option>
+                <option value="cleanser" {% if selected_type == "cleanser" %}selected{% endif %}>Cleanser</option>
+                <option value="toner" {% if selected_type == "toner" %}selected{% endif %}>Toner</option>
+                <option value="moisturizer" {% if selected_type == "moisturizer" %}selected{% endif %}>Moisturizer</option>
+                <option value="sunscreen" {% if selected_type == "sunscreen" %}selected{% endif %}>Sunscreen</option>
+                <option value="other" {% if selected_type == "other" %}selected{% endif %}>Other</option>
+            </select>
+
+            <label for="image", style="font-size: 20px;">Upload a photo of the ingredient label</label>
+            <input type="file" id="image" name="image" accept="image/*">
+            <div class="note">
+                Use a clear, well-lit photo.
+            </div>
+
+            <label for="ingredients">Or type the ingredient list</label>
+            <textarea
+                id="ingredients"
+                name="ingredients"
+                placeholder="Example: water, dimethicone, propanediol, glycerin, diglycerin."
+            ></textarea>
+            <div class="note">
+                Separate ingredients with commas.
+            </div>
+
+
+            <button type="submit">Check Ingredients</button>
+        </form>
+
+        {% if error %}
+        <div class="section concerns">
+            <h2>Error</h2>
+            <p>{{ error }}</p>
+        </div>
+        {% endif %}
+
+        {% if ingredients_list %}
+        <div class="section detected">
+            <h2>Ingredients List</h2>
+            <p>{{ ingredients_list|join(", ") }}</p>
+        </div>
+        {% endif %}
+
+        {% if result %}
+        <div class="section concerns">
+            <h2>Potential Concerns</h2>
+            <ul>
+                {% for item in result %}
+                <li>
+                    <strong>{{ item.ingredient }}</strong>
+                    {% if item.risk == "high" %}
+                        <span class="risk-high">(High concern)</span>
+                    {% elif item.risk == "moderate" %}
+                        <span class="risk-moderate">(Moderate concern)</span>
+                    {% endif %}
+                    — {{ item.reason }}
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% elif checked and not error %}
+        <div class="section detected">
+            <h2>Results</h2>
+            <p>No common eczema trigger ingredients were detected.</p>
+        </div>
+        {% else %}
+        <div class="empty-state">
+            <p>Choose a product type, then paste ingredients or upload a label image to begin.</p>
+        </div>
+        {% endif %}
+
+        {% if recommendations %}
+        <div class="section recommendations">
+            <h2>Suggested Alternatives</h2>
+
+            {% if recommendations.affordable %}
+            <h3>Affordable</h3>
+            <ul>
+                {% for key, product in recommendations.affordable.items() %}
+                <li>
+                    <strong>{{ product.name }}</strong><br><a href="{{ product.link }}" target="_blank">View Product</a><br>
+                    {{ product.description }}
+                </li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+
+            {% if recommendations.high_end %}
+            <h3>High-End</h3>
+            <ul>
+                {% for key, product in recommendations.high_end.items() %}
+                <li>
+                    <strong>{{ product.name }}</strong><br><a href="{{ product.link }}" target="_blank">View Product</a><br>
+                    {{ product.description }}
+                </li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+        </div>
+        {% endif %}
+
+        {% if show_rec_note %}
+        <div class="section detected">
+            <h2>Recommendation Note</h2>
+            <p>
+                Recommendations are only provided for cleansers, toners, moisturizers, and sunscreens.
+                Since you selected "Other," this tool will only identify potential concerns in your ingredient list.
+            </p>
+        </div>
+        {% endif %}
+
+        <div class="disclaimer">
+            <strong>Disclaimer:</strong> This is not medical advice. This tool only identifies ingredients commonly associated with eczema irritation and does not
+            account for concentration or formulation.
+        </div>
+    </div>
+</body>
+</html>
